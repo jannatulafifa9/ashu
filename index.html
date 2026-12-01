@@ -1,0 +1,569 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jannatul Mawa Afshin | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #fbfaf7;
+    color: #20283a;
+}
+
+header {
+    background: #17243b;
+    color: white;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #c9b9ed;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #c9b9ed;
+}
+
+.hero {
+    min-height: 90vh;
+    padding: 70px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 40px;
+    flex-wrap: wrap;
+    background: linear-gradient(130deg,#eee8fa,#fbfaf7);
+}
+
+.hero-text {
+    max-width: 550px;
+}
+
+.hero-text small {
+    color: #8069ad;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px,6vw,58px);
+    color: #17243b;
+    margin: 20px 0;
+}
+
+h1 span {
+    color: #8069ad;
+}
+
+.hero-text p {
+    color: #687184;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.profile {
+    width: 300px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 160px 160px 25px 25px;
+    border: 8px solid white;
+    box-shadow: 0 15px 40px #17243b30;
+}
+
+.btn {
+    display: inline-block;
+    background: #7860b7;
+    color: white;
+    padding: 13px 27px;
+    border-radius: 30px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #17243b;
+}
+
+section {
+    padding: 80px 8%;
+}
+
+.heading {
+    text-align: center;
+    font-family: 'Playfair Display',serif;
+    font-size: 36px;
+    color: #17243b;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #77738d;
+    margin-bottom: 40px;
+}
+
+.about {
+    background: white;
+    text-align: center;
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+    line-height: 2;
+    color: #687184;
+}
+
+.profile-info {
+    background: #f2eef9;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(190px,1fr));
+    gap: 20px;
+    margin-top: 35px;
+}
+
+.info-card {
+    background: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 16px;
+}
+
+.info-card h3 {
+    color: #8069ad;
+    margin-bottom: 10px;
+}
+
+.skills {
+    background: #f5f2fa;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 22px;
+    margin-top: 40px;
+}
+
+.card {
+    background: white;
+    padding: 28px;
+    border-radius: 18px;
+    transition: .3s;
+    border: 1px solid #ece7f3;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px #17243b18;
+}
+
+.icon {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: #7158ac;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #687184;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.interests {
+    background: white;
+}
+
+.interest-box {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 20px;
+}
+
+.interest {
+    padding: 25px;
+    border-radius: 16px;
+    background: #f2eef9;
+    text-align: center;
+}
+
+.interest h3 {
+    color: #7158ac;
+    margin: 12px 0;
+}
+
+.interest p {
+    color: #687184;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.vision {
+    background: #17243b;
+    color: white;
+    text-align: center;
+}
+
+.vision .heading {
+    color: #d5c5f4;
+}
+
+.vision p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 2;
+    color: #ddd9ec;
+}
+
+.quote {
+    background: #eee8fa;
+    text-align: center;
+}
+
+.quote h2 {
+    font-family: 'Playfair Display',serif;
+    color: #7158ac;
+    font-size: 27px;
+}
+
+footer {
+    background: #101b2d;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    line-height: 2;
+}
+
+@media(max-width:600px) {
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    .hero {
+        text-align: center;
+    }
+
+    .profile {
+        width: 250px;
+        height: 330px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Afshin.</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#interests">Interests</a>
+        <a href="#vision">Vision</a>
+    </nav>
+</header>
+
+<!-- INTRODUCTION -->
+
+<div class="hero" id="home">
+
+    <div class="hero-text">
+        <small>WELCOME TO MY PERSONAL PORTFOLIO</small>
+
+        <h1>Hello, I'm <span>Jannatul Mawa Afshin</span></h1>
+
+        <p>
+            A curious mind with an endless desire to learn,
+            explore and discover. I am passionate about
+            languages, science, recitation and the mysteries
+            of the universe. This is a little glimpse into
+            my world, my abilities and my aspirations.
+        </p>
+
+        <a href="#about" class="btn">Discover My World</a>
+    </div>
+
+    <img
+      src="https://raw.githubusercontent.com/jannatulafifa9/Tagar-28/main/IMG_20261010_184154.jpg"
+      alt="Jannatul Mawa Afshin"
+      class="profile"
+    >
+
+</div>
+
+<!-- ABOUT ME -->
+
+<section class="about" id="about">
+
+    <h2 class="heading">About Me</h2>
+
+    <p>
+        I am Jannatul Mawa Afshin, a student of Class Eleven.
+        I consider myself a curious learner who enjoys
+        exploring different fields of knowledge. I believe
+        that education extends far beyond academic textbooks.
+        From understanding scientific principles to learning
+        unfamiliar languages and appreciating the beauty
+        of literature, I find joy in discovering new things.
+        I aspire to develop my abilities, broaden my
+        perspective and become a lifelong learner.
+    </p>
+
+</section>
+
+<!-- PERSONAL INFORMATION -->
+
+<section class="profile-info">
+
+    <h2 class="heading">Academic Profile</h2>
+
+    <div class="info-grid">
+
+        <div class="info-card">
+            <h3>Name</h3>
+            <p>Jannatul Mawa Afshin</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Class</h3>
+            <p>Eleven</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Roll</h3>
+            <p>314</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Form</h3>
+            <p>Tagar</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section class="skills" id="skills">
+
+    <h2 class="heading">My Skills & Abilities</h2>
+
+    <p class="subtitle">
+        Areas where I explore, practise and develop my abilities.
+    </p>
+
+    <div class="grid">
+
+        <div class="card">
+            <div class="icon">🌍</div>
+            <h3>Language Learning</h3>
+            <p>
+                Learning new languages, exploring vocabulary,
+                pronunciation and discovering different
+                linguistic structures and cultures.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🎙️</div>
+            <h3>Recitation</h3>
+            <p>
+                Appreciating the art of recitation through
+                pronunciation, expression, voice modulation
+                and meaningful presentation.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">⚛️</div>
+            <h3>Physics</h3>
+            <p>
+                Exploring physical laws, understanding
+                scientific phenomena and developing
+                logical approaches to complex concepts.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🌌</div>
+            <h3>Astronomy</h3>
+            <p>
+                Exploring celestial objects, space,
+                galaxies and the fascinating mysteries
+                of the universe.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🧠</div>
+            <h3>Analytical Thinking</h3>
+            <p>
+                Enjoying logical reasoning, examining
+                ideas and understanding the principles
+                behind challenging questions.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">💻</div>
+            <h3>Digital Exploration</h3>
+            <p>
+                Exploring technology, website development
+                and creative ways to use digital platforms
+                for learning.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- INTERESTS -->
+
+<section class="interests" id="interests">
+
+    <h2 class="heading">My Interests & Passions</h2>
+
+    <p class="subtitle">
+        The things that inspire my curiosity.
+    </p>
+
+    <div class="interest-box">
+
+        <div class="interest">
+            <div class="icon">🪐</div>
+            <h3>Space & Universe</h3>
+            <p>
+                Discovering planets, stars, black holes
+                and the wonders of outer space.
+            </p>
+        </div>
+
+        <div class="interest">
+            <div class="icon">📚</div>
+            <h3>Literature</h3>
+            <p>
+                Exploring meaningful writing,
+                language and literary expression.
+            </p>
+        </div>
+
+        <div class="interest">
+            <div class="icon">🇰🇷</div>
+            <h3>Korean Language</h3>
+            <p>
+                Exploring Hangul, Korean vocabulary,
+                pronunciation and language.
+            </p>
+        </div>
+
+        <div class="interest">
+            <div class="icon">🔬</div>
+            <h3>Scientific Discovery</h3>
+            <p>
+                Understanding how the natural world
+                works through scientific exploration.
+            </p>
+        </div>
+
+        <div class="interest">
+            <div class="icon">🎨</div>
+            <h3>Creativity</h3>
+            <p>
+                Appreciating aesthetics, design
+                and different forms of expression.
+            </p>
+        </div>
+
+        <div class="interest">
+            <div class="icon">🌱</div>
+            <h3>Personal Growth</h3>
+            <p>
+                Learning continuously, developing
+                new abilities and embracing challenges.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- VISION -->
+
+<section class="vision" id="vision">
+
+    <h2 class="heading">My Vision & Aspirations</h2>
+
+    <p>
+        I aspire to become an intellectually curious,
+        independent and knowledgeable individual.
+        I want to explore different disciplines,
+        strengthen my skills and keep expanding
+        my understanding of the world. I believe
+        that curiosity is the beginning of discovery
+        and learning is a journey that never truly ends.
+    </p>
+
+</section>
+
+<!-- QUOTE -->
+
+<section class="quote">
+
+    <h2>
+        "Stay curious. Keep questioning.
+        Never stop discovering."
+    </h2>
+
+</section>
+
+<footer>
+
+    <p>Jannatul Mawa Afshin</p>
+    <p>Class Eleven | Roll 314 | Form Tagar</p>
+    <p>© 2026 | My Personal Portfolio ♡</p>
+
+</footer>
+
+</body>
+  </html>
+  
